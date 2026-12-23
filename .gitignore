@@ -1,0 +1,13 @@
+node_modules/
+.env
+**/.env
+.vscode/
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+/scraper/
+
+client/src/components/AnimatedMascot.jsx
+client/src/components/AnimatedMascot.css
